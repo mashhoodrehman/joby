@@ -10,7 +10,6 @@ Homestead.json
 Homestead.yaml
 npm-debug.log
 yarn-error.log
-.env
 .env.dusk.*
 .DS_Store
 Thumbs.db
@@ -22,8 +21,8 @@ _ide_helper.php
 composer.phar
 error.log
 output.txt
-/.vscode
 .php_cs.cache
 coverage.xml
 /coverage
 .phpunit.result.cache
+config.bat
